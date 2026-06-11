@@ -1,0 +1,23 @@
+# LinkedIn Job Search MCP Server - Requirements
+# ⚠️  Python 3.10+ REQUIRED (not compatible with Python 3.9)
+
+# Core MCP Framework (requires Python 3.10+)
+# mcp @ git+https://github.com/modelcontextprotocol/python-sdk.git
+
+# Job Scraping (requires Python 3.10+)
+# python-jobspy @ git+https://github.com/speedyapply/JobSpy.git
+
+# Supporting Libraries
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+mcp==1.9.0
+
+
+# INSTALLATION INSTRUCTIONS FOR PYTHON 3.10+:
+# 1. Install Python 3.10 or later
+# 2. Create virtual environment: python3.10 -m venv venv
+# 3. Activate: source venv/bin/activate
+# 4. Upgrade pip: pip install --upgrade pip
+# 5. Install requirements:
+#    pip install python-jobspy @ git+https://github.com/speedyapply/JobSpy.git
+# 6. Run the server: python src/index.py

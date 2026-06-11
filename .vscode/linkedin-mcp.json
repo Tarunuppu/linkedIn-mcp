@@ -1,0 +1,17 @@
+{
+    "servers": {
+        "linkedin-job-search-mcp": {
+            "type": "stdio",
+            "command": "python",
+            "args": [
+                "src/index.py"
+            ],
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "LINKEDIN_REQUEST_DELAY": "2.0",
+                "PYTHONUNBUFFERED": "1"
+            },
+            "disabled": false
+        }
+    }
+}

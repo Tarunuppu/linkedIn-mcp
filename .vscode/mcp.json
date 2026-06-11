@@ -1,0 +1,11 @@
+{
+    "servers": {
+        "database-mcp-server": {
+            "type": "stdio",
+            "command": "python",
+            "args": [
+                "src/index.py"
+            ]
+        }
+    }
+}

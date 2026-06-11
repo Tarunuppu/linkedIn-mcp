@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "linkedin-job-search-mcp"
+version = "1.0.0"
+description = "LinkedIn Job Search MCP Server with rate limiting"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+dependencies = [
+    "mcp>=0.1.0",
+    "jobspy>=1.4.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "black>=23.0",
+    "pylint>=3.0",
+]
+
+[project.scripts]
+linkedin-mcp = "src.index:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
